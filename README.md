@@ -22,4 +22,4 @@ The measured Type I error rate is 0.0685 with 40 tickets per study and 0.0555 wi
 
 ### C-4. Outlier trade-off
 
-I would use the IQR 1.5 rule, which sends 160 slow tickets for manual review. The stricter IQR 3.0 rule sends only 34 tickets, missing 126 tickets that the 1.5 rule flags. The looser IQR 1.0 rule sends 254 tickets, adding 94 reviews but catching more of the long tail.
+I would use the IQR 1.5 rule, which sends 160 slow tickets as the default for manual review. The stricter IQR 3.0 rule sends only 34 tickets, missing 126 tickets that the 1.5 rule flags, Whereas the looser IQR 1.0 rule sends 254 tickets, adding 94 reviews but catching more of the long tail. For a parametric/standard-deviation reference, z-score 3 flags 64 tickets (more than 3 standard deviations from the mean), separate from the IQR fence counts.
